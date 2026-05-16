@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Willow — Golf Equipment</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons+Round">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ── Announcement Ticker ── -->
+  <div class="ticker" id="ticker" aria-hidden="true">
+    <div class="ticker-track" id="tickerTrack">
+      <span class="ticker-text">Free Shipping on First Order</span>
+      <img src="Asset/logo/icon.svg" alt="" class="ticker-icon">
+      <span class="ticker-text">Shop New Arrivals</span>
+      <img src="Asset/logo/icon.svg" alt="" class="ticker-icon">
+      <span class="ticker-text">Free Shipping on First Order</span>
+      <img src="Asset/logo/icon.svg" alt="" class="ticker-icon">
+      <span class="ticker-text">Shop New Arrivals</span>
+      <img src="Asset/logo/icon.svg" alt="" class="ticker-icon">
+      <span class="ticker-text">Free Shipping on First Order</span>
+      <img src="Asset/logo/icon.svg" alt="" class="ticker-icon">
+      <span class="ticker-text">Shop New Arrivals</span>
+      <img src="Asset/logo/icon.svg" alt="" class="ticker-icon">
+      <span class="ticker-text">Free Shipping on First Order</span>
+      <img src="Asset/logo/icon.svg" alt="" class="ticker-icon">
+      <span class="ticker-text">Shop New Arrivals</span>
+      <img src="Asset/logo/icon.svg" alt="" class="ticker-icon">
+    </div>
+  </div>
+
+  <!-- ── Navigation ── -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <div class="nav-left">
+        <button class="nav-menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+          <span class="material-icons-round">drag_indicator</span>
+        </button>
+        <span class="material-icons-round nav-grid">drag_indicator</span>
+        <a href="#" class="nav-link nav-link-dropdown">
+          Products
+          <span class="material-icons-round nav-chevron">expand_more</span>
+        </a>
+        <a href="#" class="nav-link">Collections</a>
+        <a href="#" class="nav-link">Lifestyle</a>
+      </div>
+      <a href="#" class="nav-logo">
+        <img src="Asset/logo/full-logo.svg" alt="Willow" class="nav-logo-img">
+      </a>
+      <div class="nav-right">
+        <button class="nav-icon-btn" aria-label="Search">
+          <span class="material-icons-round">search</span>
+        </button>
+        <button class="nav-icon-btn nav-cart-btn" aria-label="Cart">
+          <span class="material-icons-round">shopping_cart</span>
+          <span class="nav-cart-count">0</span>
+        </button>
+        <button class="nav-icon-btn" aria-label="Account">
+          <span class="material-icons-round">account_circle</span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ── Mobile Nav Overlay ── -->
+  <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+    <div class="mobile-nav-inner">
+      <button class="mobile-nav-close" id="mobileNavClose" aria-label="Close menu">
+        <span class="material-icons-round">close</span>
+      </button>
+      <a href="#" class="mobile-nav-link">Products</a>
+      <a href="#" class="mobile-nav-link">Collections</a>
+      <a href="#" class="mobile-nav-link">Lifestyle</a>
+      <a href="#" class="mobile-nav-link">Our Story</a>
+      <a href="#" class="mobile-nav-link">Articles</a>
+      <div class="mobile-nav-social">
+        <a href="#" aria-label="Instagram" class="mobile-social-link">
+          <img src="Asset/social-icon/logo/instagram.svg" alt="Instagram">
+        </a>
+        <a href="#" aria-label="Facebook" class="mobile-social-link">
+          <img src="Asset/social-icon/logo/facebook.svg" alt="Facebook">
+        </a>
+        <a href="#" aria-label="X" class="mobile-social-link">
+          <img src="Asset/social-icon/logo/social_x.svg" alt="X">
+        </a>
+      </div>
+    </div>
+  </div>
+  <div class="mobile-nav-backdrop" id="mobileNavBackdrop"></div>
+
+  <!-- ── Hero ── -->
+  <section class="hero" id="hero">
+    <div class="hero-slides">
+
+      <!-- Slide 1 -->
+      <div class="hero-slide active">
+        <div class="parallax-wrap hero-bg">
+          <img src="Asset/hero-section/hero-banner-1.jpg" alt="" class="hero-img" data-parallax data-speed="0.3">
+          <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+          <div class="hero-text-group">
+            <h1 class="hero-heading serif">On The Green,<br>Off The Course</h1>
+            <p class="hero-body sans">Premium golf gear and apparel for those who demand excellence. From tee to hole, Willow offers quality and timeless style.</p>
+            <a href="#" class="btn btn-light">
+              <span class="material-icons-round">subdirectory_arrow_right</span>
+              Shop Now
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="hero-slide">
+        <div class="parallax-wrap hero-bg">
+          <img src="Asset/hero-section/hero-banner-2.jpg" alt="" class="hero-img" data-parallax data-speed="0.3">
+          <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+          <div class="hero-text-group">
+            <h1 class="hero-heading serif">The Summer '26<br>Collection</h1>
+            <p class="hero-body sans">Clean lines and breathable performance blend classic styles with modern function for those moving between course and coast.</p>
+            <a href="#" class="btn btn-light">
+              <span class="material-icons-round">subdirectory_arrow_right</span>
+              Explore Collection
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 3 -->
+      <div class="hero-slide">
+        <div class="parallax-wrap hero-bg">
+          <img src="Asset/hero-section/hero-banner-3.jpg" alt="" class="hero-img" data-parallax data-speed="0.3">
+          <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+          <div class="hero-text-group">
+            <h1 class="hero-heading serif">Precision in<br>Every Swing</h1>
+            <p class="hero-body sans">Engineered irons for golfers who value control. Premium forged steel and design deliver the response and feel you need.</p>
+            <a href="#" class="btn btn-light">
+              <span class="material-icons-round">subdirectory_arrow_right</span>
+              Shop Equipment
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Nav arrows -->
+    <div class="hero-nav">
+      <button class="hero-nav-btn" id="heroPrevBtn" aria-label="Previous slide">
+        <span class="material-icons-round">arrow_back</span>
+      </button>
+      <button class="hero-nav-btn" id="heroNextBtn" aria-label="Next slide">
+        <span class="material-icons-round">arrow_forward</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- ── Featured Products ── -->
+  <section class="featured-products">
+    <div class="featured-header">
+      <h2 class="featured-heading serif">Equipment Worthy of Your Standard</h2>
+      <div class="carousel-controls">
+        <button class="carousel-btn" id="prevBtn" aria-label="Previous product">
+          <span class="material-icons-round">arrow_back</span>
+        </button>
+        <button class="carousel-btn" id="nextBtn" aria-label="Next product">
+          <span class="material-icons-round">arrow_forward</span>
+        </button>
+      </div>
+    </div>
+    <div class="carousel-wrapper">
+      <div class="carousel-track" id="productCarousel">
+        <div class="product-card">
+          <div class="parallax-wrap product-card-media">
+            <img src="Asset/product-carousel/cypress-jersey.png" alt="Cypress Jersey" class="product-card-img" data-parallax data-speed="0.12">
+          </div>
+          <div class="product-card-overlay"></div>
+          <div class="product-card-content">
+            <h3 class="product-card-title serif">Cypress Jersey</h3>
+            <a href="#" class="link-text">
+              <span class="material-icons-round">subdirectory_arrow_right</span>
+              Shop Now
+            </a>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="parallax-wrap product-card-media">
+            <img src="Asset/product-carousel/atlas-glove.png" alt="Atlas Glove" class="product-card-img" data-parallax data-speed="0.12">
+          </div>
+          <div class="product-card-overlay"></div>
+          <div class="product-card-content">
+            <h3 class="product-card-title serif">Atlas Glove</h3>
+            <a href="#" class="link-text">
+              <span class="material-icons-round">subdirectory_arrow_right</span>
+              Shop Now
+            </a>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="parallax-wrap product-card-media">
+            <img src="Asset/product-carousel/oakmont-bag.png" alt="Oakmont Bag" class="product-card-img" data-parallax data-speed="0.12">
+          </div>
+          <div class="product-card-overlay"></div>
+          <div class="product-card-content">
+            <h3 class="product-card-title serif">Oakmont Bag</h3>
+            <a href="#" class="link-text">
+              <span class="material-icons-round">subdirectory_arrow_right</span>
+              Shop Now
+            </a>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="parallax-wrap product-card-media">
+            <img src="Asset/product-carousel/meridian-driver.png" alt="Meridian Driver" class="product-card-img" data-parallax data-speed="0.12">
+          </div>
+          <div class="product-card-overlay"></div>
+          <div class="product-card-content">
+            <h3 class="product-card-title serif">Meridian Driver</h3>
+            <a href="#" class="link-text">
+              <span class="material-icons-round">subdirectory_arrow_right</span>
+              Shop Now
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Brand Manifesto ── -->
+  <section class="section manifesto reveal">
+    <div class="manifesto-inner">
+      <p class="manifesto-label sans">Beyond the Fairway</p>
+      <blockquote class="manifesto-text serif">
+        Golf is more than 18 holes. It's the conversations over lunch, the weekend getaways, the moments that define your lifestyle. Willow understands that the game doesn't end when you leave the course, it's woven into how you live, how you dress, and how you carry yourself
+      </blockquote>
+      <a href="#" class="link-text link-text-dark">
+        <span class="material-icons-round">subdirectory_arrow_right</span>
+        Discover Our Story
+      </a>
+    </div>
+  </section>
+
+  <!-- ── Product Categories ── -->
+  <section class="section categories">
+    <div class="categories-grid">
+      <a href="#" class="category-card">
+        <div class="parallax-wrap category-media">
+          <img src="Asset/product-category/Cat-Mens.jpg" alt="Men's" class="category-img" data-parallax data-speed="0.18">
+        </div>
+        <div class="category-overlay"></div>
+        <div class="category-content">
+          <h3 class="category-title serif">Men's</h3>
+        </div>
+      </a>
+      <a href="#" class="category-card">
+        <div class="parallax-wrap category-media">
+          <img src="Asset/product-category/Cat-Womens.jpg" alt="Women's" class="category-img" data-parallax data-speed="0.18">
+        </div>
+        <div class="category-overlay"></div>
+        <div class="category-content">
+          <h3 class="category-title serif">Women's</h3>
+        </div>
+      </a>
+      <a href="#" class="category-card">
+        <div class="parallax-wrap category-media">
+          <img src="Asset/product-category/Cat-Limited.jpg" alt="Limited Edition" class="category-img" data-parallax data-speed="0.18">
+        </div>
+        <div class="category-overlay"></div>
+        <div class="category-content">
+          <h3 class="category-title serif">Limited Edition</h3>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- ── Fullscreen Banner ── -->
+  <section class="fs-banner">
+    <div class="fs-banner-bg parallax-wrap">
+      <img src="Asset/fullscreen-banner/FS-Banner.jpg" alt="" class="fs-banner-img" id="fsBannerImg" data-parallax data-speed="0.2">
+    </div>
+    <div class="fs-banner-content">
+      <div class="fs-banner-text-group">
+        <div>
+          <h2 class="fs-banner-heading serif">Summer '26</h2>
+          <p class="fs-banner-body sans">The collection blends classic styles with modern performance. Made for seamless movement.</p>
+        </div>
+        <a href="#" class="btn btn-light">
+          <span class="material-icons-round">subdirectory_arrow_right</span>
+          Learn More
+        </a>
+      </div>
+      <div class="fs-banner-thumbs">
+        <button class="thumb thumb-active" data-src="Asset/fullscreen-banner/next-product/product-1.jpg" aria-label="View product 1">
+          <img src="Asset/fullscreen-banner/next-product/product-1.jpg" alt="">
+        </button>
+        <button class="thumb" data-src="Asset/fullscreen-banner/next-product/product-2.png" aria-label="View product 2">
+          <img src="Asset/fullscreen-banner/next-product/product-2.png" alt="">
+        </button>
+        <button class="thumb" data-src="Asset/fullscreen-banner/next-product/product-3.jpg" aria-label="View product 3">
+          <img src="Asset/fullscreen-banner/next-product/product-3.jpg" alt="">
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── New Arrival — Image Left ── -->
+  <section class="new-arrival">
+    <div class="new-arrival-grid">
+      <div class="new-arrival-image parallax-wrap">
+        <img src="Asset/new-arrival/n-a-1.jpg" alt="New Arrival" data-parallax data-speed="0.15">
+      </div>
+      <div class="new-arrival-content reveal">
+        <p class="section-label sans">New Arrivals</p>
+        <h2 class="new-arrival-heading serif">Built for the Journey, Designed for the Destination</h2>
+        <a href="#" class="btn btn-dark">
+          <span class="material-icons-round">subdirectory_arrow_right</span>
+          Learn More
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── New Arrival — Image Right ── -->
+  <section class="new-arrival new-arrival-reverse">
+    <div class="new-arrival-grid">
+      <div class="new-arrival-content reveal">
+        <p class="section-label sans">New Arrivals</p>
+        <h2 class="new-arrival-heading serif">The sun sets on another perfect round. You slip into something timeless. This is where the day truly begins</h2>
+        <a href="#" class="btn btn-dark">
+          <span class="material-icons-round">subdirectory_arrow_right</span>
+          Learn More
+        </a>
+      </div>
+      <div class="new-arrival-image parallax-wrap">
+        <img src="Asset/new-arrival/n-a-2.jpg" alt="New Arrival" data-parallax data-speed="0.15">
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Articles ── -->
+  <section class="section articles reveal">
+    <h2 class="articles-heading serif">Latest Articles</h2>
+    <div class="articles-list">
+
+      <article class="article-row" data-img="Asset/article-image/The Art of the Pre-Round Ritual.png">
+        <div class="article-row-inner">
+          <h3 class="article-title serif">The Art of the Pre-Round Ritual</h3>
+          <div class="article-meta">
+            <p class="sans">For the discerning golfer, the game begins long before the first swing. Discover how top players prepare their mind, body, and equipment for peak performance.</p>
+            <a href="#" class="link-text link-text-dark">
+              <span class="material-icons-round">subdirectory_arrow_right</span>
+              Read More
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <article class="article-row" data-img="Asset/article-image/Five Courses Worth the Journey.png">
+        <div class="article-row-inner">
+          <h3 class="article-title serif">Five Courses Worth the Journey</h3>
+          <div class="article-meta">
+            <p class="sans">From coastal cliffs to mountain retreats, we spotlight the world's most breathtaking golf destinations that combine championship play with unparalleled luxury.</p>
+            <a href="#" class="link-text link-text-dark">
+              <span class="material-icons-round">subdirectory_arrow_right</span>
+              Read More
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <article class="article-row" data-img="Asset/article-image/Beyond Performance_ Why Equipment Matters.png">
+        <div class="article-row-inner">
+          <h3 class="article-title serif">Beyond Performance: Why Equipment Matters</h3>
+          <div class="article-meta">
+            <p class="sans">It's not just about distance or accuracy. The right equipment speaks to who you are as a player and how you approach the game.</p>
+            <a href="#" class="link-text link-text-dark">
+              <span class="material-icons-round">subdirectory_arrow_right</span>
+              Read More
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <article class="article-row" data-img="Asset/article-image/The Modern Golf Wardrobe.png">
+        <div class="article-row-inner">
+          <h3 class="article-title serif">The Modern Golf Wardrobe</h3>
+          <div class="article-meta">
+            <p class="sans">Gone are the days of stiff polos and pleated khakis. Today's golf style is refined, versatile, and built for life beyond the 18th hole.</p>
+            <a href="#" class="link-text link-text-dark">
+              <span class="material-icons-round">subdirectory_arrow_right</span>
+              Read More
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <article class="article-row" data-img="Asset/article-image/Mastering the Mental Game.png">
+        <div class="article-row-inner">
+          <h3 class="article-title serif">Mastering the Mental Game</h3>
+          <div class="article-meta">
+            <p class="sans">Technique can be taught. Strength can be trained. But the mental edge? That's what separates good golfers from great ones.</p>
+            <a href="#" class="link-text link-text-dark">
+              <span class="material-icons-round">subdirectory_arrow_right</span>
+              Read More
+            </a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+    <div class="articles-footer">
+      <a href="#" class="link-text link-text-dark">
+        <span class="material-icons-round">subdirectory_arrow_right</span>
+        Explore All Articles
+      </a>
+    </div>
+  </section>
+
+  <!-- Floating article image -->
+  <div class="article-float" id="articleFloat" aria-hidden="true">
+    <img id="articleFloatImgA" class="article-float-img" src="" alt="">
+    <img id="articleFloatImgB" class="article-float-img" src="" alt="">
+  </div>
+
+  <!-- ── Newsletter ── -->
+  <section class="section newsletter reveal">
+    <div class="newsletter-inner">
+      <div class="newsletter-text">
+        <h2 class="newsletter-heading serif">Join the Standard</h2>
+        <p class="sans newsletter-body">Be the first to know about new releases, exclusive collections, and stories from the Willow community. Subscribe and stay connected to what matters.</p>
+      </div>
+      <form class="newsletter-form" id="newsletterForm">
+        <div class="newsletter-field">
+          <input type="email" placeholder="Enter Your Email Address" class="newsletter-input sans" required autocomplete="email">
+          <button type="submit" class="btn btn-dark newsletter-submit">
+            Subscribe
+          </button>
+        </div>
+        <p class="newsletter-success sans" id="newsletterSuccess">Thank you — welcome to the community.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ── Footer ── -->
+  <footer class="footer">
+
+    <!-- Section 1: white background, links -->
+    <div class="footer-nav-section">
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <div class="footer-nav-col">
+          <p class="footer-nav-label sans">Explore</p>
+          <a href="#" class="footer-nav-link sans">Products</a>
+          <a href="#" class="footer-nav-link sans">Collections</a>
+          <a href="#" class="footer-nav-link sans">New Arrivals</a>
+        </div>
+        <div class="footer-nav-col">
+          <p class="footer-nav-label sans">Company</p>
+          <a href="#" class="footer-nav-link sans">Lifestyle</a>
+          <a href="#" class="footer-nav-link sans">Our Story</a>
+          <a href="#" class="footer-nav-link sans">Articles</a>
+        </div>
+        <div class="footer-nav-col">
+          <p class="footer-nav-label sans">Support</p>
+          <a href="#" class="footer-nav-link sans">My Account</a>
+          <a href="#" class="footer-nav-link sans">Shipping</a>
+          <a href="#" class="footer-nav-link sans">Returns</a>
+          <a href="#" class="footer-nav-link sans">FAQs</a>
+        </div>
+        <div class="footer-nav-col">
+          <p class="footer-nav-label sans">Legal</p>
+          <a href="#" class="footer-nav-link sans">Terms &amp; Conditions</a>
+          <a href="#" class="footer-nav-link sans">Privacy Policy</a>
+        </div>
+      </nav>
+      <div class="footer-social">
+        <a href="#" class="footer-social-link" aria-label="Instagram">
+          <img src="Asset/social-icon/logo/instagram.svg" alt="" class="footer-social-icon">
+        </a>
+        <a href="#" class="footer-social-link" aria-label="Facebook">
+          <img src="Asset/social-icon/logo/facebook.svg" alt="" class="footer-social-icon">
+        </a>
+        <a href="#" class="footer-social-link" aria-label="X">
+          <img src="Asset/social-icon/logo/social_x.svg" alt="" class="footer-social-icon">
+        </a>
+      </div>
+    </div>
+
+    <!-- Section 2: full-bleed image + yellow wordmark -->
+    <div class="footer-hero">
+      <div class="parallax-wrap footer-bg-wrap">
+        <img src="Asset/footer-background/footer-bg.jpg" alt="" class="footer-bg-img" data-parallax data-speed="0.08">
+      </div>
+      <div class="footer-hero-inner">
+        <div class="footer-wordmark" id="footerWordmark">
+          <img src="Asset/logo/full-logo.svg" alt="Willow" class="footer-wordmark-fallback">
+        </div>
+        <p class="footer-copy sans">© 2026 Willow. All Rights Reserved</p>
+      </div>
+    </div>
+
+  </footer>
+
+  <script src="https://unpkg.com/lenis@1.1.14/dist/lenis.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
