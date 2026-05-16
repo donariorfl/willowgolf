@@ -395,13 +395,13 @@
         svg.querySelectorAll('[fill]').forEach(el => {
           const fill = el.getAttribute('fill');
           if (fill && fill !== 'none' && fill !== 'transparent') {
-            el.setAttribute('fill', '#ffff69');
+            el.setAttribute('fill', '#F9FAFB');
           }
         });
 
         svg.querySelectorAll('path, rect, circle, polygon, ellipse').forEach(el => {
           if (!el.getAttribute('fill')) {
-            el.setAttribute('fill', '#ffff69');
+            el.setAttribute('fill', '#F9FAFB');
           }
         });
 
